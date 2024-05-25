@@ -16,3 +16,12 @@ We've already configured a branch protection rule for `main` branch. Here is wha
 
 - Checking `Require status checks to pass before merging`
 - In `Status check that are required` we added `check (1.10, ubuntu-latest x64)` that [corresponds to this workflow](https://github.com/tensor4all/T4ARegistry/blob/8c2ab93b05564096b347d61f23e09c911846ad45/.github/workflows/registry-consistency-ci.yml#L15-L29)
+
+## Useful links (in Japanese)
+
+ブランチ保護・Auto-merge に関する日本語でまとまった役立つリンク集です
+
+- [auto-mergeで「CI通ったらmergeしてリリースします」を自動化する](https://zenn.dev/cumet04/articles/auto-merge-deploy)
+- [Check! GitHub auto-merge は "プルリクエストのブロックが解消されたとき" に自動でマージさせる機能](https://zenn.dev/dzeyelid/articles/5ab31d2cc162b1)
+- [[Github Actionsを使ってプルリクエストを自動でマージしたい](https://blog.ryskit.com/entry/2022/12/17/162518)](https://blog.ryskit.com/entry/2022/12/17/162518)
+
