@@ -23,5 +23,4 @@ We've already configured a branch protection rule for `main` branch. Here is wha
 
 - [auto-mergeで「CI通ったらmergeしてリリースします」を自動化する](https://zenn.dev/cumet04/articles/auto-merge-deploy)
 - [Check! GitHub auto-merge は "プルリクエストのブロックが解消されたとき" に自動でマージさせる機能](https://zenn.dev/dzeyelid/articles/5ab31d2cc162b1)
-- [[Github Actionsを使ってプルリクエストを自動でマージしたい](https://blog.ryskit.com/entry/2022/12/17/162518)](https://blog.ryskit.com/entry/2022/12/17/162518)
-
+- [Github Actionsを使ってプルリクエストを自動でマージしたい](https://blog.ryskit.com/entry/2022/12/17/162518)
